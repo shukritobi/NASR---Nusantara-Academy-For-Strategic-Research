@@ -4,7 +4,7 @@ Responsive single-page website concept for Nusantara Academy for Strategic Resea
 
 ## Preview
 
-GitHub Pages: https://shukritobi.github.io/NASR---Nusantara-Academy-For-Strategic-Research/
+GitHub Pages: https://shukritobi.github.io/NASR-Nusantara-Academy-For-Strategic-Research/
 
 ## Included
 
